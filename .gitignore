@@ -9,3 +9,4 @@ yarn-debug.log*
 yarn.lock
 package-lock.log*
 .pnpm-debug.log*
+.freebuff
